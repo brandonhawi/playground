@@ -15,8 +15,7 @@
         "ms-toolsai.jupyter",
         "charliermarsh.ruff",
         "-ms-python.autopep8",
-        "-ms-python.vscode-pylance",
-        "DBCode.dbcode"
+        "-ms-python.vscode-pylance"
       ],
       "settings": {
         "notebook.formatOnSave.enabled": true,
